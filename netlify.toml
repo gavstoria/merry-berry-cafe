@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Konfigurasi ini sangat penting untuk Single Page Application (React)
+# Memastikan semua route/URL yang diakses langsung dialihkan ke index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
